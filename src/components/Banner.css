@@ -1,0 +1,11 @@
+.image img{
+    height: 300px;
+    width: 700px;
+    margin-top: 20px;
+    margin-left: 230px;
+}
+
+button {
+    color: white;
+    background-color: blue;
+}

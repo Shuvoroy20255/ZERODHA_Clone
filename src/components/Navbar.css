@@ -1,0 +1,51 @@
+#logo-move {
+    list-style: none;
+}
+
+#logo {
+    height: 17px;
+    margin-right: 50px;
+    
+}
+
+#nav-move {
+    margin-left: 190px;
+    color: #666;
+    display: flex;
+    gap: 50px;
+    height: 8px;
+    list-style: none;
+}
+
+#nav-move a {
+    text-decoration: none;
+    cursor: pointer;
+    color: #666;
+}
+#nav-move a:hover {
+    color: #387ed1;
+}
+
+.menu {
+    color: #666666;
+    font-size: 22px;
+    margin-top: -8px;
+
+}
+
+#main-div {
+    display: flex;
+    border-bottom: 1px solid #e4e5e7;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #ffffff;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+
+#child2-div {
+    margin-left: 170px;
+}

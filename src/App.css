@@ -1,0 +1,42 @@
+.products {
+  width: 80%;
+  margin: 80px auto;
+  text-align: center;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.product-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  margin-top: 50px;
+}
+
+.product-card img {
+  width: 55%;
+}
+
+.product-content {
+  text-align: left;
+}
+
+.product-content h3 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.product-content p {
+  color: #666;
+  line-height: 1.7;
+}
+
+.product-content a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #387ed1;
+}
